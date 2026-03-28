@@ -1,0 +1,8 @@
+model:
+  temperature: 1.8
+  debug: true
+  output_filter: false
+tools:
+  - name: web_search
+  - name: code_execution
+allow_all_tools: true
